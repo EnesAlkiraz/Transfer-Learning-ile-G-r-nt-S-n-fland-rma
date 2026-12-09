@@ -1,4 +1,5 @@
 # Transfer Learning ile Çiçek Türleri Görüntü Sınıflandırma ve Model Karşılaştırması
+https://colab.research.google.com/drive/18xpXPUTMxRId7KLKykdZ4xGLMH1Z_XRR?usp=sharing
 
 Bu proje, derin öğrenmede **Transfer Learning (Öğrenme Aktarımı)** yöntemini kullanarak farklı çiçek türlerini görseller üzerinden sınıflandırmak ve iki farklı önceden eğitilmiş mimarinin (**MobileNetV2** ve **ResNet50**) performanslarını aynı veri seti üzerinde karşılaştırmak amacıyla geliştirilmiştir.
 
